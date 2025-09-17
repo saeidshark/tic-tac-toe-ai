@@ -1,2 +1,3 @@
-# tic-tac-toe-ai
 C++
+
+use codeblocks app for run this program
